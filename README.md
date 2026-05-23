@@ -1,10 +1,10 @@
 # first-pr-sandbox
 
-A smple sandbox repository for learning how to open pull requests.
+A simple sandbox repository for learning how to open pull requests.
 
 ## Getting started
 
-Clone this repositry and start experimenting!
+Clone this repository and start experimenting!
 
 ## Contributing
 
